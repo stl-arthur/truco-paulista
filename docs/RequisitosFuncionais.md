@@ -1,6 +1,6 @@
 # Requisitos funcionais — Mesa 12
 
-**Versão 3.0** — Todos os requisitos abaixo descrevem comportamentos implementados. A rastreabilidade aponta para regras de negócio (RN) e casos de uso (UC). Prioridade essencial (E) ou desejável (D).
+Todos os requisitos abaixo descrevem comportamentos implementados. A rastreabilidade aponta para regras de negócio (RN) e casos de uso (UC). Prioridade essencial (E) ou desejável (D).
 
 | ID / prioridade | Requisito | Critério de aceitação | RN | UC |
 |---|---|---|---|---|

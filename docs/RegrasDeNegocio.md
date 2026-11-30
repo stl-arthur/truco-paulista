@@ -1,6 +1,5 @@
 # Regras de negócio — Truco Paulista
 
-**Versão 3.0 | Mesa 12**
 
 ## 1. Escopo e vocabulário
 

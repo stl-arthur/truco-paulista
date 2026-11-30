@@ -1,7 +1,5 @@
 # Casos de uso — Mesa 12
 
-**Versão 3.0**
-
 ## 1. Fronteira e atores
 
 O sistema é a aplicação local de Truco Paulista. O ator externo é o **Jogador humano**, que interage com as cartas, apostas e controles. Os três bots, o motor de regras e os temporizadores são componentes internos; não são atores UML externos. As ações automáticas aparecem nos fluxos dos casos de uso e em UC04, comportamento interno reutilizado.

@@ -1,6 +1,6 @@
 # Requisitos não funcionais — Mesa 12
 
-**Versão 3.0** — A tabela distingue condições verificáveis de metas de qualidade. Não são prometidas certificações ou compatibilidade não testada.
+A tabela distingue condições verificáveis de metas de qualidade. Não são prometidas certificações ou compatibilidade não testada.
 
 | ID | Categoria | Requisito | Verificação |
 |---|---|---|---|
