@@ -1,4 +1,4 @@
-# Mesa 12 — Truco Paulista | versão 3.0
+# Mesa 12 — Truco Paulista
 
 Jogo local de quatro participantes (humano e três bots), em duas duplas, com documentação de análise de sistemas.
 
@@ -24,7 +24,3 @@ Apostas representam pontos, sem dinheiro. A dupla que aceita o último aumento p
 Os sete botões de sinais ficam abaixo das ações. Em cada vaza, escolha um gesto de uma carta que ainda possui, inclusive fora do seu turno. Os gestos aparecem brevemente junto ao nome do emissor; os bots também sinalizam e os adversários podem ser observados. Os quatro naipes correspondem às manilhas, não a cartas comuns de qualquer valor. Não há sinais na mão de ferro ou durante decisões de aposta. No ritmo Normal, a reação dura até 1,4 s; um bot que sinaliza aguarda mais 1,5 s antes de agir. Os sinais não entram no histórico. A legenda é uma convenção da aplicação, não um padrão universal de gestos.
 
 Os nomes podem ser alterados antes de cada partida. Os campos vazios usam os padrões Você, Lucas, Rafael e Marina (na ordem das posições 0 a 3); os nomes não mudam as duplas. Nada é enviado à rede ou persistido após recarregar a página.
-
-## Validação da versão 3
-
-Execute `node tests/engine.test.js` a partir da raiz. O teste opcional `python tests/interface_test.py` requer Playwright e Chromium em `/usr/bin/chromium`; incorpora os arquivos na página de teste porque o ambiente bloqueia `file://`. Verifica configuração, duplicidade, sinais, expiração, reação do bot, reinício e largura móvel. Não exige essas ferramentas para jogar.
