@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1120" viewBox="0 0 1120 1120" role="img" aria-labelledby="title desc">
+<title id="title">Diagrama de casos de uso — Mesa 12</title><desc id="desc">Jogador humano associado aos casos de uso externos. Extensões condicionais de jogar carta e inclusão de iniciar partida no reinício.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#36566b"/></marker></defs>
+<rect width="1120" height="1120" fill="#fff"/><rect x="225" y="50" width="865" height="1020" rx="12" fill="#f7fafc" stroke="#334155" stroke-width="2"/><g font-family="Arial,sans-serif" fill="#172b3a"><text x="250" y="82" font-size="20" font-weight="bold">Mesa 12 — Truco Paulista</text>
+<g stroke="#334155" stroke-width="2" fill="none"><circle cx="90" cy="380" r="20"/><path d="M90 400 V465 M55 420 H125 M90 465 L62 505 M90 465 L118 505"/><path d="M125 420 H185 V125 M185 420 V950"/></g><text x="90" y="535" text-anchor="middle" font-size="15">Jogador humano</text>
+<path d="M185 125 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="125" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="410" y="122" text-anchor="middle" font-size="13" font-weight="bold">UC01</text><text x="410" y="140" text-anchor="middle" font-size="15">Iniciar partida</text>
+<path d="M185 200 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="200" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="410" y="197" text-anchor="middle" font-size="13" font-weight="bold">UC02</text><text x="410" y="215" text-anchor="middle" font-size="15">Jogar carta</text>
+<path d="M185 275 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="275" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="410" y="272" text-anchor="middle" font-size="13" font-weight="bold">UC05</text><text x="410" y="290" text-anchor="middle" font-size="15">Solicitar aumento</text>
+<path d="M185 350 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="350" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="410" y="347" text-anchor="middle" font-size="13" font-weight="bold">UC06</text><text x="410" y="365" text-anchor="middle" font-size="15">Responder a aumento</text>
+<path d="M185 425 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="425" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="410" y="422" text-anchor="middle" font-size="13" font-weight="bold">UC07</text><text x="410" y="440" text-anchor="middle" font-size="15">Decidir mão de onze</text>
+<path d="M185 500 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="500" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="410" y="497" text-anchor="middle" font-size="13" font-weight="bold">UC09</text><text x="410" y="515" text-anchor="middle" font-size="15">Iniciar próxima mão</text>
+<path d="M185 575 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="575" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="410" y="572" text-anchor="middle" font-size="13" font-weight="bold">UC10</text><text x="410" y="590" text-anchor="middle" font-size="15">Reiniciar partida</text>
+<path d="M185 650 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="650" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="410" y="647" text-anchor="middle" font-size="13" font-weight="bold">UC11</text><text x="410" y="665" text-anchor="middle" font-size="15">Consultar informações</text>
+<path d="M185 725 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="725" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="410" y="722" text-anchor="middle" font-size="13" font-weight="bold">UC12</text><text x="410" y="740" text-anchor="middle" font-size="15">Ajustar ritmo</text>
+<ellipse cx="900" cy="145" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="900" y="142" text-anchor="middle" font-size="13" font-weight="bold">UC03</text><text x="900" y="160" text-anchor="middle" font-size="15">Jogar carta coberta</text>
+<path d="M765 145 H690 V200 H545" fill="none" stroke="#36566b" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="710" y="136" font-size="12" text-anchor="middle">«extend»</text>
+<ellipse cx="900" cy="260" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="900" y="257" text-anchor="middle" font-size="13" font-weight="bold">UC04</text><text x="900" y="275" text-anchor="middle" font-size="15">Resolver vaza e mão</text>
+<path d="M765 260 H690 V200 H545" fill="none" stroke="#36566b" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="710" y="251" font-size="12" text-anchor="middle">«extend»</text>
+<ellipse cx="900" cy="375" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/><text x="900" y="372" text-anchor="middle" font-size="13" font-weight="bold">UC08</text><text x="900" y="390" text-anchor="middle" font-size="15">Jogar na mão de ferro</text>
+<path d="M765 375 H690 V200 H545" fill="none" stroke="#36566b" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="710" y="366" font-size="12" text-anchor="middle">«extend»</text>
+<path d="M185 125 V35 H1075 V145 H1035 M1075 145 V375 H1035" fill="none" stroke="#718096"/>
+<path d="M545 575 H595 V125 H545" fill="none" stroke="#36566b" stroke-dasharray="6 4" marker-end="url(#arrow)"/><text x="605" y="530" font-size="12">«include»</text>
+<text x="750" y="440" font-size="13">UC04: somente após a quarta carta.</text><text x="750" y="465" font-size="13">UC03 e UC08: condições especiais.</text><text x="250" y="1040" font-size="13">Linha contínua: associação com ator. Seta tracejada: dependência UML.</text>
+<path d="M185 800 H275 M185 875 H275 M185 950 H275" stroke="#718096" fill="none"/>
+<ellipse cx="410" cy="800" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/>
+<text x="410" y="797" text-anchor="middle" font-size="13" font-weight="bold">UC13</text>
+<text x="410" y="815" text-anchor="middle" font-size="15">Configurar nomes</text>
+<ellipse cx="410" cy="875" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/>
+<text x="410" y="872" text-anchor="middle" font-size="13" font-weight="bold">UC14</text>
+<text x="410" y="890" text-anchor="middle" font-size="15">Emitir sinal</text>
+<ellipse cx="410" cy="950" rx="135" ry="29" fill="#fff" stroke="#36566b" stroke-width="1.6"/>
+<text x="410" y="947" text-anchor="middle" font-size="13" font-weight="bold">UC15</text>
+<text x="410" y="965" text-anchor="middle" font-size="15">Observar sinais</text>
+<path d="M410 96 V95 H635 V800 H545" fill="none" stroke="#36566b" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="645" y="770" font-size="12">«include» UC01 → UC13</text>
+<text x="750" y="500" font-size="13">UC14 e UC15: comunicação opcional.</text>
+</g></svg>

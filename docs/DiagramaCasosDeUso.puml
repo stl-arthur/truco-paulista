@@ -1,0 +1,40 @@
+@startuml
+left to right direction
+actor "Jogador humano" as J
+rectangle "Mesa 12 — Truco Paulista" {
+  usecase "UC01\nIniciar partida" as U1
+  usecase "UC02\nJogar carta" as U2
+  usecase "UC03\nJogar carta coberta" as U3
+  usecase "UC04\nResolver vaza e mão" as U4
+  usecase "UC05\nSolicitar aumento" as U5
+  usecase "UC06\nResponder a aumento" as U6
+  usecase "UC07\nDecidir mão de onze" as U7
+  usecase "UC08\nJogar na mão de ferro" as U8
+  usecase "UC09\nIniciar próxima mão" as U9
+  usecase "UC10\nReiniciar partida" as U10
+  usecase "UC11\nConsultar informações" as U11
+  usecase "UC12\nAjustar ritmo" as U12
+  usecase "UC13\nConfigurar nomes" as U13
+  usecase "UC14\nEmitir sinal" as U14
+  usecase "UC15\nObservar sinais" as U15
+}
+J -- U1
+J -- U2
+J -- U3
+J -- U5
+J -- U6
+J -- U7
+J -- U8
+J -- U9
+J -- U10
+J -- U11
+J -- U12
+J -- U13
+J -- U14
+J -- U15
+U3 ..> U2 : <<extend>>
+U8 ..> U2 : <<extend>>
+U4 ..> U2 : <<extend>>\n[quarta carta]
+U10 ..> U1 : <<include>>
+U1 ..> U13 : <<include>>
+@enduml

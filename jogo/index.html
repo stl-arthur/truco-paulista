@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mesa 12 | Truco Paulista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div>
+            <small>CLUBE DE CARTAS / PAULISTA</small>
+            <h1>Mesa 12 <span>♣</span></h1>
+        </div>
+        <div class="settings">
+            <label for="pace">Ritmo</label>
+            <select id="pace">
+                <option value="1">Normal</option>
+                <option value="1.6">Tranquilo</option>
+                <option value="0.65">Rápido</option>
+            </select>
+            <button id="restart" class="secondary">Nova partida</button>
+        </div>
+    </header>
+    <dialog id="setup" aria-labelledby="setup-title">
+        <form id="setup-form">
+            <p class="eyebrow">PREPARE SUA MESA</p>
+            <h2 id="setup-title">Quem vai jogar?</h2>
+            <p class="muted">Escolha os quatro nomes. Você controla o primeiro jogador.</p>
+            <fieldset>
+                <legend>Sua dupla</legend>
+                <label for="name0">Você</label>
+                <input id="name0" maxlength="24" value="Você" autocomplete="off">
+                <label for="name2">Parceiro</label>
+                <input id="name2" maxlength="24" value="Rafael" autocomplete="off">
+            </fieldset>
+            <fieldset>
+                <legend>Dupla adversária</legend>
+                <label for="name1">Adversário à direita</label>
+                <input id="name1" maxlength="24" value="Lucas" autocomplete="off">
+                <label for="name3">Adversário à esquerda</label>
+                <input id="name3" maxlength="24" value="Marina" autocomplete="off">
+            </fieldset>
+            <p id="setup-error" role="alert"></p>
+            <button class="primary" type="submit">Começar partida</button>
+        </form>
+    </dialog>
+    <main id="match" hidden>
+        <aside class="panel scoreboard">
+            <h2>Placar da partida</h2>
+            <div id="score"></div>
+            <h2>Ordem das manilhas</h2>
+            <div id="manilhas" class="manilhas"></div>
+            <p class="muted">Cartas comuns, da menor à maior:<br>4 · 5 · 6 · 7 · Q · J · K · A · 2 · 3</p>
+            <p class="muted">A primeira vaza empatada obriga a jogar a maior carta restante, exceto na mão de ferro.</p>
+        </aside>
+        <section class="panel game" aria-label="Mesa de jogo">
+            <div id="status" class="status" role="status" aria-live="polite"></div>
+            <div class="table">
+                <div id="p2" class="seat north"></div>
+                <div id="p1" class="seat east"></div>
+                <div class="center">
+                    <div id="vira" class="vira"></div>
+                    <div id="played" class="played"></div>
+                </div>
+                <div id="p3" class="seat west"></div>
+                <div id="p0" class="seat south"></div>
+            </div>
+            <div class="player-area">
+                <div id="hand-hint" class="muted"></div>
+                <div id="hand" class="hand" aria-label="Suas cartas"></div>
+                <div class="decision-row">
+                    <div class="bet-bar">
+                        <button id="raise" class="primary">TRUCO!</button>
+                        <div id="raise-hint" class="muted"></div>
+                    </div>
+                    <div id="actions" class="actions"></div>
+                </div>
+                <section class="signal-panel" aria-labelledby="signals-title">
+                    <h2 id="signals-title">Sinais da mesa</h2>
+                    <div id="signal-buttons" class="signal-buttons"></div>
+                    <p id="signal-hint" class="muted"></p>
+                    <p class="signal-note muted">Os gestos aparecem por instantes junto aos participantes.</p>
+                </section>
+            </div>
+        </section>
+        <aside class="panel history-panel">
+            <h2>Histórico da mesa</h2>
+            <p class="muted">Eventos mais recentes primeiro.</p>
+            <div id="history" role="log" aria-live="off"></div>
+        </aside>
+    </main>
+    <script src="engine.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
